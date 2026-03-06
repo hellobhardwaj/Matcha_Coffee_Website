@@ -1,0 +1,199 @@
+??? Next.js 16.1.6 (Turbopack)
+
+  Creating an optimized production build ...
+node.exe : 
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (:String) [],    
+ RemoteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+> Build error occurred
+Error: Turbopack build 
+failed with 3 errors:
+./app/layout.tsx
+Specified module 
+format (CommonJs) is 
+not matching the 
+module format of the 
+source code 
+(EcmaScript Modules)
+The CommonJs module 
+format was specified 
+in the package.json 
+that is affecting this 
+source file or by 
+using an special 
+extension, but 
+Ecmascript 
+import/export syntax 
+is used in the source 
+code.
+The module was 
+automatically 
+converted to an 
+EcmaScript module, but 
+that is in conflict 
+with the specified 
+module format. Either 
+change the "type" 
+field in the 
+package.json or 
+replace EcmaScript 
+import/export syntax 
+with CommonJs syntas 
+in the source file.
+In some cases 
+EcmaScript 
+import/export syntax 
+is added by an 
+transform and isn't 
+actually part of the 
+source code. In these 
+cases revisit 
+transformation options 
+to inject the correct 
+syntax.
+
+
+./app/page.tsx
+Specified module 
+format (CommonJs) is 
+not matching the 
+module format of the 
+source code 
+(EcmaScript Modules)
+The CommonJs module 
+format was specified 
+in the package.json 
+that is affecting this 
+source file or by 
+using an special 
+extension, but 
+Ecmascript 
+import/export syntax 
+is used in the source 
+code.
+The module was 
+automatically 
+converted to an 
+EcmaScript module, but 
+that is in conflict 
+with the specified 
+module format. Either 
+change the "type" 
+field in the 
+package.json or 
+replace EcmaScript 
+import/export syntax 
+with CommonJs syntas 
+in the source file.
+In some cases 
+EcmaScript 
+import/export syntax 
+is added by an 
+transform and isn't 
+actually part of the 
+source code. In these 
+cases revisit 
+transformation options 
+to inject the correct 
+syntax.
+
+Import traces:
+  Client Component 
+Browser:
+    ./app/page.tsx 
+[Client Component 
+Browser]
+    ./app/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./app/page.tsx 
+[Client Component SSR]
+    ./app/page.tsx 
+[Server Component]
+
+
+./components/CoffeeCanv
+as.tsx
+Specified module 
+format (CommonJs) is 
+not matching the 
+module format of the 
+source code 
+(EcmaScript Modules)
+The CommonJs module 
+format was specified 
+in the package.json 
+that is affecting this 
+source file or by 
+using an special 
+extension, but 
+Ecmascript 
+import/export syntax 
+is used in the source 
+code.
+The module was 
+automatically 
+converted to an 
+EcmaScript module, but 
+that is in conflict 
+with the specified 
+module format. Either 
+change the "type" 
+field in the 
+package.json or 
+replace EcmaScript 
+import/export syntax 
+with CommonJs syntas 
+in the source file.
+In some cases 
+EcmaScript 
+import/export syntax 
+is added by an 
+transform and isn't 
+actually part of the 
+source code. In these 
+cases revisit 
+transformation options 
+to inject the correct 
+syntax.
+
+Import traces:
+  Client Component 
+Browser:
+    ./components/Coffee
+Canvas.tsx [Client 
+Component Browser]
+    ./app/page.tsx 
+[Client Component 
+Browser]
+    ./app/page.tsx 
+[Server Component]
+
+  Client Component SSR:
+    ./components/Coffee
+Canvas.tsx [Client 
+Component SSR]
+    ./app/page.tsx 
+[Client Component SSR]
+    ./app/page.tsx 
+[Server Component]
+
+
+    at ignore-listed 
+frames
